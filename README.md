@@ -70,7 +70,7 @@ https://fluxra.tech/
 
 </p>
 
----
+----
 
 ## 📊 Platform Status
 
