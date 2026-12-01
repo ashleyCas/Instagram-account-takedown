@@ -38,7 +38,7 @@
 ## 📸 Preview
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/786396170876223498/1569722821104504913/showc.png?ex=6af47dcc&is=6af32c4c&hm=797413a7ef33e0a52dedcbcb0df75badb5e9685eaeb36aedea5ae7ad8b1a8eac&" width="55%" alt="Preview">
+  <img src="https://media.discordapp.net/attachments/786396170876223498/1577318235089403925/image.png?ex=6b101f94&is=6b0ece14&hm=17833ee1968224253d05c046a9c403dd0febc399a8dfcea767b2c4b01f505722&format=webp&quality=lossless" width="55%" alt="Preview">
 </p>
 <br>
 
