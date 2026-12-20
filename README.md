@@ -34,7 +34,6 @@
 </p>
 
 -----
-
 ## 📸 Preview
 
 <p align="center">
