@@ -12,7 +12,7 @@
 <br>
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/786396170876223498/1579843299076734996/image.png?ex=6b252cba&is=6b23db3a&hm=11ce92436b84600464823a694728e01ce3334136c4370fc17b5052bb59b94d65&format=webp&quality=lossless&width=640&height=640" width="180" alt="Logo">
+  <img src="https://cdn.discordapp.com/attachments/786396170876223498/1579843299076734996/image.png?ex=6b2a72ba&is=6b29213a&hm=c88549e980f199294d7291e03e4685d6ab8f16274b806f178cd07722ec24aaec&" alt="Logo">
 </p>
 
 ### 🌐 Official Website
