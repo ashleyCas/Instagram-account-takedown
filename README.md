@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://youtu.be/dI8NBW0JaJ4">
-    <img src="https://img.youtube.com/vi/dI8NBW0JaJ4/maxresdefault.jpg" width="850" alt="Video Showcase">
+    <img src="https://img.youtube.com/vi/3zkJ4mIqFBs/maxresdefault.jpg" width="850" alt="Video Showcase">
   </a>
 </p>
 
