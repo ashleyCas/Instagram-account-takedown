@@ -41,7 +41,7 @@
 </p>
 <br>
 
------
+----
 ## 💎 Getting Access
 
 ### Step 1
