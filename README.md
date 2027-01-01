@@ -12,7 +12,7 @@
 <br>
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/786396170876223498/1585717658861699332/image.png?ex=6b2eae27&is=6b2d5ca7&hm=05c2702deee015cfdfc21f81ca1306297b133efb35955d6af04a46be3cdf61dc&" alt="Logo" width="200">
+  <img src="https://cdn.discordapp.com/attachments/786396170876223498/1585717658861699332/image.png?ex=6b389167&is=6b373fe7&hm=7000eddd96c76ed8325b201396da099ad95e8fa40cde29695e3440ac0f4b1f8c&" alt="Logo" width="200">
 </p>
 
 ### 🌐 Official Website
@@ -37,7 +37,7 @@
 ## 📸 Preview
 
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/786396170876223498/1585718009895583885/image.png?ex=6b2eae7a&is=6b2d5cfa&hm=c29d7f6e2829e681f3ab65fe3e0d659c7c8aca7441063849c99947bb1903cc79&format=webp&quality=lossless" width="55%" alt="Preview">
+  <img src="https://cdn.discordapp.com/attachments/786396170876223498/1585718009895583885/image.png?ex=6b3891ba&is=6b37403a&hm=77e98c365f16946928d734ed4fc1a0dc915fd1bb165b376295b819785311c8e9&" width="55%" alt="Preview">
 </p>
 <br>
 
